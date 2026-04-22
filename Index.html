@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoMining - Mine de Bitcoin simplifiée</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #0a0f1e 0%, #0f172a 100%);
+            color: #e2e8f0;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 2rem;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+        }
+        h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+        .badge {
+            background: #FFD70022;
+            color: #FFD700;
+            padding: 0.3rem 0.8rem;
+            border-radius: 2rem;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+            border: 1px solid #FFD70066;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            color: #0a0f1e;
+            font-weight: bold;
+            padding: 1rem 2rem;
+            border-radius: 3rem;
+            text-decoration: none;
+            margin-top: 1.5rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            font-size: 1.2rem;
+        }
+        .btn:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 25px -5px #FFD70066;
+        }
+        .disclaimer {
+            font-size: 0.8rem;
+            color: #94a3b8;
+            text-align: center;
+            margin-top: 2rem;
+            border-top: 1px solid #334155;
+            padding-top: 1.5rem;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .feature {
+            background: #1e293b;
+            padding: 1.2rem;
+            border-radius: 1.2rem;
+        }
+        .code {
+            background: #0f172a;
+            padding: 0.5rem 1rem;
+            border-radius: 1rem;
+            font-family: monospace;
+            font-size: 1.2rem;
+            text-align: center;
+            margin: 1rem 0;
+            border: 1px solid #FFD70033;
+        }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.8rem; }
+            .card { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="badge">⚡ Minage de Bitcoin sans matériel</div>
+            <h1>GoMining<br>Gagnez du Bitcoin chaque jour</h1>
+            <p>GoMining simplifie le minage de Bitcoin. Achetez des hashrates virtuels, et recevez des récompenses quotidiennes en BTC. Pas besoin d'acheter ni d'entretenir du matériel.</p>
+            
+            <div class="features">
+                <div class="feature">🔌 <strong>100% digital</strong><br>Pas de bruit, pas de chaleur, pas d'électricité</div>
+                <div class="feature">💰 <strong>Paiements quotidiens</strong><br>Recevez vos BTC tous les jours</div>
+                <div class="feature">🛡️ <strong>Transparent</strong><br>Basé sur de vrais centres de minage</div>
+            </div>
+
+            <div class="code">
+                🎁 Code promo : <strong style="color:#FFD700">s6sql</strong>
+            </div>
+
+            <a href="https://gomining.com/?ref=s6sql" class="btn" target="_blank" rel="noopener noreferrer">
+                🚀 Rejoindre GoMining
+            </a>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">Cliquez pour vous inscrire – le code <strong>s6sql</strong> est déjà appliqué.</p>
+        </div>
+
+        <div class="disclaimer">
+            ⚠️ <strong>Lien de parrainage</strong> – En utilisant ce lien, je reçois une commission. <br>
+            Le minage comporte des risques, renseignez-vous avant d'investir. Contenu promotionnel.
+        </div>
+    </div>
+</body>
+</html>
